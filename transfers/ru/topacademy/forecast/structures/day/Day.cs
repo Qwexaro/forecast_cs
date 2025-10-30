@@ -6,7 +6,7 @@ namespace ru.topacademy.forecast.structures.day
     {
         public DateTime date;
         public WeatherForecast forecast;
-
+        
         public Day(DateTime date, WeatherForecast forecast)
         {
             this.date = date;
